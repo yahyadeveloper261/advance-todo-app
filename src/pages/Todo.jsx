@@ -9,7 +9,7 @@ import Progress from "../components/Progress";
 import ClearMarked from "../components/ClearMarkedTodos";
 import ClearAllTodos from "../components/ClearAllTodos";
 import Dark from "../components/Dark";
-import CheckBox from "../Components/CheckBox";
+import CheckBox from "../components/CheckBox";
 import DelEdit from "../components/DelEdit";
 import CategoryPriority from "../components/CategoryPriority";
 
